@@ -1,7 +1,7 @@
 {
-  "surumKodu": 9,
-  "surumAdi": "0.8",
-  "apk": "https://github.com/ufuk3320/ezan-vakti-veri/releases/download/v0.8/ezan-vakti-0.8.apk",
-  "sha256": "ffbcfd6a83546e5f0314878f36967c8f902372234ffd4d1ad94496b6053f1fcb",
-  "boyut": 9012455
+  "surumKodu": 10,
+  "surumAdi": "0.9",
+  "apk": "https://github.com/ufuk3320/ezan-vakti-veri/releases/download/v0.9/ezan-vakti-0.9.apk",
+  "sha256": "cb4064fd82cef14331a88ad7f98b624df4cc3ecf95419b413208978182e67bfc",
+  "boyut": 9012611
 }
